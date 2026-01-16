@@ -1,7 +1,7 @@
 # Franka Human Friendly Controllers
 
 ### What is this repository useful for? 
-This code is build on top of [Franka Cartesian Control](https://github.com/frankaemika/franka_ros/blob/develop/franka_example_controllers/src/cartesian_impedance_example_controller.cpp). 
+This code is build on top of [Franka Cartesian Control](https://github.com/frankarobotics/franka_ros/blob/develop/franka_example_controllers/src/cartesian_impedance_example_controller.cpp). 
 This code has some other desirable features for human-robot interaction.
 
 Features:
@@ -22,7 +22,7 @@ will make the last joint vibrate for 0.5 seconds.
 - **Read external forces**: The controller reads the external forces and torques from the robot and publish them in the topic /force_torque_ext. The message type is geometry_msgs/WrenchStamped. This value is already filtered as it is also compensating for the gravity, Coriolis and friction forces.
 
 ### Installation 
-- Install Franka ROS from [here](https://frankaemika.github.io/docs/installation_linux.html)
+- Install Franka ROS from [here](https://frankarobotics.github.io/docs/libfranka/docs/installation.html)
 
 - Go the the catkin_ws and clone franka_ros from source
 ```
@@ -36,7 +36,7 @@ git clone https://github.com/franzesegiovanni/franka_human_friendly_controllers.
 cd .. 
 catkin build -DMAKE_BUILD_TYPE=Release -DFranka_DIR:PATH=~/libfranka/build
 ```
-To check the compatibility of the franka ros and the libfranka, please give a look [here](https://frankaemika.github.io/docs/compatibility.html).
+To check the compatibility of the franka ros and the libfranka, please give a look [here](https://frankarobotics.github.io/docs/compatibility.html).
 
 To run the controller:
 - Switch on your Panda robot (make sure the gripper is initialized correctly), unlock its joints (and activate the FCI).
